@@ -35,7 +35,7 @@ DiffRhythm  is the ***first*** open-sourced diffusion-based music generation mod
 
 ## News and Updates
 
-*  **DiffRhythm-v1.2 Official Launch!**
+*  **DiffRhythm-v1.2 **
 
    Version 1.2 largely resolves repetition and omission issues, significantly improves audio quality and arrangement with richer instrumentation, and enables song editing and continuation with advanced understanding of music structure and style.
 
@@ -62,15 +62,11 @@ DiffRhythm  is the ***first*** open-sourced diffusion-based music generation mod
 
     ✨ Special Thanks to community contributor @Jourdelune for implementing these features via #PR29!
 
-    **Full Release Notes**: See [src/update_alert.md](src/update_alert.md) for  details, demos, and roadmap.
-
     Break the rules. Make music that shouldn't exist.
 
 * **2025.3.7 🔥** **DiffRhythm** is now officially licensed under the **Apache 2.0 License**! 🎉 As the first diffusion-based music generation model, DiffRhythm opens up exciting new possibilities for AI-driven creativity in music. Whether you're a researcher, developer, or music enthusiast, we invite you to explore, innovate, and build upon this foundation. 
 
 * **2025.3.6 🔥** The local deployment guide is now available.
-
-* **2025.3.4 🔥** We released the [DiffRhythm paper](https://arxiv.org/abs/2503.01183) and [Huggingface Space demo](https://huggingface.co/spaces/ASLP-lab/DiffRhythm).
 
 ## TODOs
 - [ ] Support Colab.
@@ -165,7 +161,7 @@ call scripts\infer_prompt_ref.bat
 
 Example files of lrc and reference audio can be found in `infer/example`.
 
-You can use [the tools](https://huggingface.co/spaces/ASLP-lab/DiffRhythm) we provide on huggingface to generate the lrc.
+
 
 **Note that DiffRhythm-base requires a minimum of 8G of VRAM. To meet the 8G VRAM requirement, use the `--chunked` argument when running the inference. Higher VRAM may be required if chunked decoding is disabled.**
 
