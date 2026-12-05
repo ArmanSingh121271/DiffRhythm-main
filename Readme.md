@@ -6,25 +6,6 @@
    <h1>Di♪♪Rhythm: Blazingly Fast and Embarrassingly Simple</br>End-to-End Full-Length Song Generation with Latent Diffusion</h1>
 </p>
 
-Ziqian Ning, Huakang Chen, Yuepeng Jiang, Chunbo Hao, Guobin Ma, Shuai Wang, Jixun Yao, Lei Xie†
-
-<p align="center">
-  <a href="https://huggingface.co/spaces/ASLP-lab/DiffRhythm">Huggingface Space Demo</a>
-  <br>
-  <b>DiffRhythm 2</b> &nbsp;&nbsp;|&nbsp;&nbsp;
-  📑 <a href="https://arxiv.org/pdf/2510.22950">Paper</a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  🎵 <a href="https://aslp-lab.github.io/DiffRhythm2.github.io/">Demo</a>
-  <br>
-  <b>DiffRhythm+</b> &nbsp;&nbsp;|&nbsp;&nbsp;
-  📑 <a href="https://arxiv.org/abs/2507.12890">Paper</a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  🎵 <a href="https://longwaytog0.github.io/DiffRhythmPlus/">Demo</a>
-  <br>
-  <b>DiffRhythm</b> &nbsp;&nbsp;|&nbsp;&nbsp;
-  📑 <a href="https://arxiv.org/abs/2503.01183">Paper</a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  🎵 <a href="https://aslp-lab.github.io/DiffRhythm.github.io/">Demo</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  💬 <a href="src/contact.md">WeChat (微信)</a>
-</p>
 
 DiffRhythm  is the ***first*** open-sourced diffusion-based music generation model that is capable of creating full-length songs. The name combines "Diff" (referencing its diffusion architecture) with "Rhythm" (highlighting its focus on music and song creation). The Chinese name 谛韵 (Dì Yùn) phonetically mirrors "DiffRhythm", where "谛" (attentive listening) symbolizes auditory perception, and "韵" (melodic charm) represents musicality.
 
@@ -148,8 +129,6 @@ But before running the inference on Windows, make sure you set the user envirome
 `PHONEMIZER_ESPEAK_LIBRARY` -> `C:\Program Files\eSpeak NG\libespeak-ng.dll`\
 `PHONEMIZER_ESPEAK_PATH` -> `C:\Program Files\eSpeak NG`\
 Change `C:\Program Files\eSpeak NG` to your eSpeak installation directory and reboot your PC to apply changes.
-
-*Installing Japanese voices, mbrola binaries and unpacking an mbrola_ph folder (as described [here](https://github.com/ASLP-lab/DiffRhythm/issues/15) and [here](https://github.com/ASLP-lab/DiffRhythm/issues/22)) are **no longer required** when running on Windows. See https://github.com/ASLP-lab/DiffRhythm/issues/17#issuecomment-2705058729, [this](https://github.com/ASLP-lab/DiffRhythm/commit/2ea9424274df10670ddc613b5d61cc16d13e2b88) and [this commit](https://github.com/ASLP-lab/DiffRhythm/commit/1ad7229e1a774c9a2a0c4888103dd4ea7176aebb).*
 
 After this, you will also be able to run inference scripts on Windows (please note that English lyrics will be used here):
 ```batch
